@@ -1,0 +1,4 @@
+In "Harry Potter and the Prisoner of Azkaban" finish the sentence said by Prof. Snape. "Turn to page ___.",393,391,394,396, C
+What is the name of the vault where the Sorcerer's Stone is hidden in Harry Potter and the Philosopher's Stone?,Vault 687,Vault 713,Vault 321,Vault 115,B
+What creature's venom is used to destroy Horcruxes?,Basilisk,Acromantula,Thestral,Niffler,A
+What are the three Deathly Hallows?,Wand & Cloak & and Map,Cloak & Stone & Wand,Map & Stone & Sword,Wand & Cloak & Sword, B

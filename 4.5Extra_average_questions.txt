@@ -1,0 +1,4 @@
+Who killed Bellatrix Lestrange?,Harry Potter,Molly Weasley,Neville Longbottom,Ginny Weasley,B
+What magical object does Harry use to get the Triwizard Cup in Harry Potter and the Goblet of Fire?,A broomstick,A Portkey,A Time-Turner,A wand,B
+What is the name of the Weasley family's house?,The Burrow,Grimmauld Place,Godric's Hollow,The Shrieking Shack,A
+What spell is used to summon objects?,Expelliarmus,Lumos,Accio,Wingardium Leviosa,C

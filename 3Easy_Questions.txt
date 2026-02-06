@@ -1,0 +1,5 @@
+Which Hogwarts houses is Harry Potter Sorted?,Gryffindor,Ravenclaw,Slytherin,Hufflepuff,A
+Who is the Headmaster of Hogwarts during Harry Potter's 1st year stay?,Severus Snape,Minerva McGonagall,Albus Dumbledore,Dolores Umbridge,C
+What kind of animal was the pet that Harry Potter owned?,Snake,Owl,Frog,Rat,B
+What is Lord Voldemort's full name?,Tom Marvolos Riddle,Tom Marvolo Riddle,Tom Marvolus Riddle,Tom Marvollo Riddle,B
+Who is the Hogwarts professor that is a werewolf?,Argus Filch,Sirius Black,Horace Slughorn,Remus Lupin,D

@@ -1,0 +1,4 @@
+What is Prof. Minerva McGonagall's animagus?,Dog,Stag,Cat,Phoenix,C
+Who is Harry Potter's best friend?,Neville Longbottom,Ron Weasley,Draco Malfoy,Seamus Finnigan,B
+What shape is Harrys scar?,A crescent moon,A lightning bolt,A star,A wand,B
+What is the name of the sport played on broomsticks?,Quodpot,Gobstones,Wizard Polo,Quidditch, D
